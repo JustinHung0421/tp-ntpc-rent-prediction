@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 忽略所有 data 資料夾底下的 csv（保留 .txt 健檢紀錄上傳）
+data/*.csv
+tests/sample_final_1000.csv
+*.pkl
+*.joblib
